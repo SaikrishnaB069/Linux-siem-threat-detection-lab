@@ -1,0 +1,16 @@
+Failed Logins:
+index=main source="/var/log/auth.log" "Failed password" | timechart count
+
+Top Source IPs:
+index=main source="/var/log/auth.log" "Failed password"
+| rex "from (?<src_ip>\d+\.\d+\.\d+\.\d+)"
+| stats count by src_ip
+
+Successful Logins:
+index=main source="/var/log/auth.log" "Accepted password" | timechart count
+
+sudo Activity:
+index=main source="/var/log/auth.log" sudo | timechart count
+
+Total Auth Events:
+index=main source="/var/log/auth.log" | stats count

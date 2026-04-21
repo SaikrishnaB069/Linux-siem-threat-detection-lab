@@ -1,0 +1,19 @@
+Project: Linux SIEM Log Monitoring & Threat Detection Lab
+
+Tools Used:
+- Splunk
+- Ubuntu Server VM
+- Kali Linux
+
+Monitored Logs:
+- /var/log/auth.log
+
+Detections:
+- Failed SSH logins
+- Successful logins
+- Source IP analysis
+- sudo activity
+- Total auth events dashboard
+
+Outcome:
+Built a functional SOC monitoring dashboard using real Linux authentication logs.
